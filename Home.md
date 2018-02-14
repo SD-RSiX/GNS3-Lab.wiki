@@ -19,7 +19,7 @@ Firstly, clone the repository to your machine running:
 git clone git@github.com:SD-RSiX/GNS3-Lab.git
 cd sd-rsix-lab
 
-# People in developers team should use:
+# Members of this project should use:
 git clone git@github.com:SD-RSiX/GNS3-Lab.git
 ```
 
