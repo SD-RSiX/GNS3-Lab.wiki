@@ -16,27 +16,30 @@ The Lab is based on GNS3, Docker, [Quagga](http://www.nongnu.org/quagga/), and [
 Firstly, clone the repository to your machine running:
 
 ```
+# Project members/developers:
 git clone git@github.com:SD-RSiX/GNS3-Lab.git
-cd sd-rsix-lab
+cd GNS3-Lab/
 
-# Members of this project should use:
+# Users
 git clone git@github.com:SD-RSiX/GNS3-Lab.git
+cd GNS3-Lab/
 ```
 
 The links below will guide you through the next steps:
 
 1. [Building Docker images](https://github.com/SD-RSiX/GNS3-Lab/wiki/Building-Docker-images)
 2. [GNS3 configuration](https://github.com/SD-RSiX/GNS3-Lab/wiki/GNS3-configuration)
-3. [Connecting to an OpenFlow controller](https://github.com/SD-RSiX/GNS3-Lab/wiki/Connecting-to-an-OpenFlow-controller)
 
-If you jumped the last step or you don't intend to run an OpenFlow controller, you need to [configure the Open vSwitches to run on _standalone mode_](ovs-modes.md).
+If you intend to run this lab with an OpenFlow controller, follow to [Connecting to an OpenFlow controller](https://github.com/SD-RSiX/GNS3-Lab/wiki/Connecting-to-an-OpenFlow-controller) page. Otherwise you may [configure the OVS switches to run as a normal L2 switches](https://github.com/SD-RSiX/GNS3-Lab/wiki/Open-vSwitch-Modes). The [SD]RSiX Controller also provides an app to [configure the switches to run as normal L2 switches](https://github.com/SD-RSiX/Controller#running).
 
-Press the "Run/Play" button.
+# Running
+
+Press the "Run/Play" button in GNS3.
 
 __Important:__ After the Lab starts, click on any of the Cisco IOS Routers and select _Auto Idle-PC_ to reduce the burden of the Lab on your computer.
 
 
 # Additional Information/Configuration
 
-* [Open vSwitch Modes](ovs-modes.md): Running the Lab without a controller, as a regular network lab.
-* [Managing Docker images (Quagga routers)](managing-docker.md): Updating the Docker-based routers / rebuilding images
+* [Open vSwitch Modes](https://github.com/SD-RSiX/GNS3-Lab/wiki/Open-vSwitch-Modes): Running the Lab without a controller, as a regular network lab.
+* [Managing Docker images (Quagga routers)](https://github.com/SD-RSiX/GNS3-Lab/wiki/Managing-Docker-images): Updating the Docker-based routers / rebuilding images
