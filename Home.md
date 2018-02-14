@@ -16,11 +16,11 @@ The Lab is based on GNS3, Docker, [Quagga](http://www.nongnu.org/quagga/), and [
 Firstly, clone the repository to your machine running:
 
 ```
-git clone https://arbiza@bitbucket.org/sd-rsix/sd-rsix-lab.git
+git clone git@github.com:SD-RSiX/GNS3-Lab.git
 cd sd-rsix-lab
 
 # People in developers team should use:
-git clone git@bitbucket.org/sd-rsix/sd-rsix-lab.git
+git clone git@github.com:SD-RSiX/GNS3-Lab.git
 ```
 
 The links below will guide you through the next steps:
