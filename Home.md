@@ -18,6 +18,9 @@ Firstly, clone the repository to your machine running:
 ```
 git clone https://arbiza@bitbucket.org/sd-rsix/sd-rsix-lab.git
 cd sd-rsix-lab
+
+# People in developers team should use:
+git clone git@bitbucket.org/sd-rsix/sd-rsix-lab.git
 ```
 
 The links below will guide you through the next steps:
