@@ -25,9 +25,9 @@ git clone git@github.com:SD-RSiX/GNS3-Lab.git
 
 The links below will guide you through the next steps:
 
-1. [Building Docker images](docker-images.md)
-2. [GNS3 configuration](gns3.md)
-3. Optional: [Connecting an OpenFlow controller](controller.md)
+1. [Building Docker images](https://github.com/SD-RSiX/GNS3-Lab/wiki/Building-Docker-images)
+2. [GNS3 configuration](https://github.com/SD-RSiX/GNS3-Lab/wiki/GNS3-configuration)
+3. [Connecting to an OpenFlow controller](https://github.com/SD-RSiX/GNS3-Lab/wiki/Connecting-to-an-OpenFlow-controller)
 
 If you jumped the last step or you don't intend to run an OpenFlow controller, you need to [configure the Open vSwitches to run on _standalone mode_](ovs-modes.md).
 
